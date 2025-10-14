@@ -14,7 +14,7 @@ from img2table.document import Image
 from img2table.ocr import TesseractOCR
 
 print("Current Working Directory:", os.getcwd())
-new_directory_path = "/Users/bradykennedy/Desktop/Coding/Projects/StarLearningCenterMaps"
+new_directory_path = "" #Set WD
 try:
     os.chdir(new_directory_path)
     print("New Working Directory:", os.getcwd())
