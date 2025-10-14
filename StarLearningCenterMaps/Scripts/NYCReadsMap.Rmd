@@ -1,0 +1,70 @@
+---
+title: "Get NYC Reads Map Data"
+author: "brdyk"
+date: '2025'
+output: html_document
+---
+
+```{r setup, echo = TRUE, results = 'hide'}
+knitr::opts_knit$set(root.dir = "~/Desktop/Coding/Projects/StarLearningCenterMaps")
+library(magrittr)
+library(magick)
+library(tidyverse)
+library(tesseract)
+library(stringr)
+library(Hmisc)
+```
+
+```{r load and pre-process image}
+image_path <- "./RawData/NYCReadsCurriculaTable.jpeg"
+
+image <- image_read(image_path) %>% 
+  image_trim() %>%
+  image_quantize(colorspace = "gray") %>% 
+  image_threshold(type = "white", threshold = "70%") %>%
+  image_contrast(sharpen = 1) %>%
+  image_normalize() %>%
+  image_enhance()
+
+image
+```
+
+```{r extract text from image}
+text <- image %>%
+  image_ocr() 
+```
+
+```{r create and clean dataframe}
+df <- data.frame(str_split(text, "\n")[[1]])
+
+colnames(df)[1] <- "A"
+
+df_split <- df %>%
+  separate(A, into = c("district", "B"), sep = " ", extra = "merge") %>%
+  separate(B, into = c("borough", "curricula"), sep = " ", extra = "merge") %>%
+  slice(-1) %>%
+  filter(!is.na(borough)) 
+
+new_row <- data.frame(district = 15, borough = "Brooklyn", curricula = "Wit & Wisdom OR Into Reading (at schools with dual language programs")
+
+insert_after_row <- 14
+
+df_split <- rbind(
+  df_split[1:insert_after_row, ],      
+  new_row,                   
+  df_split[-(1:insert_after_row), ]   
+)
+
+rownames(df_split) <- 1:33
+
+df_split <- df_split %>% 
+  mutate(district = row.names(.)) %>%
+  mutate(district = if_else(district == "33", "75",district)) %>%
+  mutate(borough = if_else(borough == "Staten", "Staten Island",borough),
+         curricula = if_else(curricula == "Island Into Reading", "Into Reading", curricula)) %>%
+  mutate(borough = if_else(borough %nin% c("Brooklyn","Manhattan","Queens","Staten Island","Bronx"),NA,borough)) %>%
+  mutate(curricula = if_else(curricula == "Wit 8 Wisdom","Wit & Wisdom",curricula))
+```
+```{r save file}
+write_csv(df_split,"./ProcessedData/NYCReadsCurriculaData.csv")
+```
