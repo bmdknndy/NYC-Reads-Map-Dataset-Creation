@@ -1,0 +1,3 @@
+Tutors at the Star Learning Program were having trouble determining which curriculum their students used after the 2024 revamping of the citywide reading materials, so I created this map and a searchable dataset that they can type their student's school into and see which plan to follow.
+
+District-level data for curricula changes was only available as an image from DOE, so I used OCR in R to extract it into a tabular format. I used the nycschools package in Python to quickly query the school names, boroughs, and districts. Then I used R and QGIS to turn it into a database and map for the tutors to use!
