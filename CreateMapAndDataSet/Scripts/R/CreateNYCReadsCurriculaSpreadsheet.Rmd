@@ -1,0 +1,41 @@
+---
+title: "Create NYC Reads Curricula Spreadsheet"
+author: "bmdknndy"
+date: '2025'
+output: html_document
+---
+
+```{r setup, echo = TRUE, results = 'hide'}
+knitr::opts_knit$set(root.dir = "~/Documents/GitHub/NYC-Reads-Map-Dataset-Creation/CreateMapAndDataSet")
+library(tidyverse)
+library(data.table)
+library(stringr)
+library(Hmisc)
+```
+
+```{r load data}
+nycreads <- fread("./ProcessedData/NYCReadsCurriculaData.csv")
+schools <- fread("./ProcessedData/NYC_ElementaryServing_Schools_2024-25.csv")
+```
+
+```{r clean data}
+schools_cln <- schools %>%
+  select(school_name, boro, district) %>%
+  mutate(school_name = toupper(school_name)) %>%
+  mutate(school_name = gsub("[^[:alnum:] ]", "", school_name)) %>%
+  distinct() %>%
+  filter(district %nin% c(84,79)) #Filter out charter schools & special ed only schools
+```
+
+```{r join data}
+df <- schools_cln %>%
+  left_join(nycreads) %>%
+  select(-borough)
+```
+
+```{r save final df}
+write_csv(df, "~/Documents/GitHub/NYC-Reads-Map-Dataset-Creation/assets/df.csv")
+```
+
+
+

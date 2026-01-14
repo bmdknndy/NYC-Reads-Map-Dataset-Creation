@@ -1,0 +1,61 @@
+---
+title: "index"
+format: html
+---
+
+---
+title: "NYC Reads Curricula: Map & School Lookup"
+subtitle: "View map & search schools by name to see the current reading curriculum"
+format:
+  html:
+    theme: cosmo
+    toc: false
+    page-layout: full
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r set up}
+library(tidyverse)
+library(reactable)
+library(htmltools)
+library(readr)
+library(stringr)
+```
+
+::::: columns
+::: {.column width="35%"}
+```{r display map}
+knitr::include_graphics("assets/map.jpg")
+```
+:::
+
+::: {.column width="65%"}
+```{r display df}
+df <- readr::read_csv("assets/df.csv", show_col_types = FALSE)
+
+df <- df %>% # clean names a bit more
+  mutate(
+    school_name = str_squish(school_name),
+    boro = str_to_title(boro)
+  )
+
+reactable(df,
+  searchable = TRUE,
+  filterable = TRUE,
+  defaultPageSize = 25,
+  striped = TRUE,
+  highlight = TRUE,
+  bordered = TRUE,
+  columns = list(
+    school_name = colDef(name = "School Name", minWidth = 240),
+    boro     = colDef(name = "Borough", minWidth = 110),
+    district    = colDef(name = "District", minWidth = 90),
+    curricula  = colDef(name = "Curriculum", minWidth = 180)
+  )
+)
+```
+:::
+:::::

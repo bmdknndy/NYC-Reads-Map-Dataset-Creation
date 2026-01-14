@@ -1,0 +1,14 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+/.quarto/
+**/*.quarto_ipynb
+
+.venv/
+
+__pycache__/
+*.pyc
+
+./CreateMapAndDataSet/RawData

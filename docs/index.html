@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>NYC Reads Curricula: Map &amp; School Lookup</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5b4ad623e5705c0698d39aec6f10cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="site_libs/core-js-2.5.3/shim.min.js"></script>
+<script src="site_libs/react-18.2.0/react.min.js"></script>
+<script src="site_libs/react-18.2.0/react-dom.min.js"></script>
+<script src="site_libs/reactwidget-2.0.0/react-tools.js"></script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<link href="site_libs/reactable-0.4.5/reactable.css" rel="stylesheet">
+<script src="site_libs/reactable-binding-0.4.5/reactable.js"></script>
+
+
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">NYC Reads Curricula: Map &amp; School Lookup</h1>
+<p class="subtitle lead">View map &amp; search schools by name to see the current reading curriculum</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="columns">
+<div class="column" style="width:35%;">
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="assets/map.jpg" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:65%;">
+<div class="cell">
+<div class="cell-output-display">
+<div class="reactable html-widget html-fill-item" id="htmlwidget-40473bbbdab4f7cbb173" style="width:auto;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-40473bbbdab4f7cbb173">{"x":{"tag":{"name":"Reactable","attribs":{"data":{"school_name":["LEADERS OF EXCELLENCE ADVOCACY AND DISCOVERY","LEARNING THROUGH PLAY PREK CENTER","PS 001 COURTLANDT SCHOOL","PS 018 JOHN PETER ZENGER","PS 025 BILINGUAL SCHOOL","PS 030 WILTON","PS 043 JONAS BRONCK","PS 049 WILLIS AVENUE","PS 065 MOTHER HALE ACADEMY","PS 154 JONATHAN D HYATT","PS 157 GROVE HILL","PS 161 JUAN PONCE DE LEON SCHOOL","PS 179","PS 277","PS 5 PORT MORRIS","PSMS 029 MELROSE SCHOOL","PSMS 031 THE WILLIAM LLOYD GARRISON","SOUTH BRONX LITERACY ACADEMY","YOUNG LEADERS ELEMENTARY SCHOOL","BRONX DELTA SCHOOL","PS 036 UNIONPORT","PS 048 JOSEPH R DRAKE","PS 062 INOCENSIO CASANOVA","PS 069 JOURNEY PREP SCHOOL","PS 071 ROSE E SCALA","PS 072 DR WILLIAM DORNEY","PS 093 ALBERT G OLIVER","PS 100 ISAAC CLASON","PS 107","PS 130 ABRAM STEVENS HEWITT","PS 138 SAMUEL RANDALL","PS 146 EDWARD COLLINS","PS 152 EVERGREEN","PS 182","PS 304 EARLY CHILDHOOD SCHOOL","PS 583","PS 75 SCHOOL OF RESEARCH AND DISCOVERY","PS X014 SENATOR JOHN CALANDRA","PS X140 THE EAGLE SCHOOL","THE DR EMMETT W BASSETT SCHOOL","THE LONGWOOD ACADEMY OF DISCOVERY","GARDEN OF LEARNING AND DISCOVERY PREK CENTER","GRANT AVENUE ELEMENTARY SCHOOL","LUCERO ELEMENTARY SCHOOL","MOUNT EDEN CHILDRENS ACADEMY","PS 011 HIGHBRIDGE","PS 028 MOUNT HOPE","PS 035 FRANZ SIEGEL","PS 042 CLAREMONT","PS 053 BASHEER QUISIM","PS 055 BENJAMIN FRANKLIN","PS 058","PS 063 AUTHORS ACADEMY","PS 070 MAX SCHOENFELD","PS 073 BRONX","PS 109 SEDGWICK","PS 110 THEODORE SCHOENFELD","PS 126 DR MARJORIE H DUNBAR","PS 132 GARRET A MORGAN","PS 163 ARTHUR A SCHOMBURG","PS 170","PS 199X THE SHAKESPEARE SCHOOL","PS 204 MORRIS HEIGHTS","PS 236 LANGSTON HUGHES","PS X088 S SILVERSTEIN LITTLE SPARROW SCHOOL","PS X114 LUIS LLORENS TORRES SCHOOLS","PSIS 218 RAFAEL HERNANDEZ DUAL LANGUAGE MAGNE","PSMS 004 CROTONA PARK WEST","SHERIDAN ACADEMY FOR YOUNG LEADERS","THE FAMILY SCHOOL","THE NEW AMERICAN ACADEMY AT ROBERTO CLEMENTE STATE","THE WALTON AVENUE SCHOOL","AMPARK NEIGHBORHOOD","BEDFORD PARK ELEMENTARY SCHOOL","MILTON FEIN SCHOOL","PS 008 ISAAC VARIAN","PS 023 THE NEW CHILDRENS SCHOOL","PS 024 SPUYTEN DUYVIL","PS 032 BELMONT","PS 033 TIMOTHY DWIGHT","PS 046 EDGAR ALLAN POE","PS 056 NORWOOD HEIGHTS","PS 059 THE COMMUNITY SCHOOL OF TECHNOLOGY","PS 081 ROBERT J CHRISTEN","PS 085 GREAT EXPECTATIONS","PS 086 KINGSBRIDGE HEIGHTS","PS 091 BRONX","PS 094 KINGS COLLEGE SCHOOL","PS 095 SHEILA MENCHER","PS 159 LUIS MUNOZ MARIN BILING","PS 205 FIORELLO LAGUARDIA","PS 207","PS 209","PS 226","PS 246 POE CENTER","PS 279 CAPTAIN MANUEL RIVERA JR","PS 291","PS 3 RAUL JULIA MICRO SOCIETY","PS 306","PS 310 MARBLE HILL","PS 315 LAB SCHOOL","PS 340","PS 360","PS 396","PS 9 RYER AVENUE ELEMENTARY SCHOOL","PS X015 INSTITUTE FOR ENVIRONMENTAL LEARNING","PS X037 MULTIPLE INTELLIGENCE SCHOOL","PSIS 54","PSMS 280 MOSHOLU PARKWAY","PSMS 20 POGEORGE J WERDANN III","ROSE HILL EARLY CHILDHOOD ACADEMIES","SCHOOL FOR ENVIRONMENTAL CITIZENSHIP","THE BRONX STEM AND ARTS ACADEMY","BAYCHESTER ACADEMY","CORNERSTONE ACADEMY FOR SOCIAL ACTION","LINDEN TREE ELEMENTARY SCHOOL","PS 016 WAKEFIELD","PS 019 JUDITH K WEISS","PS 021 PHILIP H SHERIDAN","PS 041 GUN HILL ROAD","PS 068 BRONX","PS 076 THE BENNINGTON SCHOOL","PS 078 ANNE HUTCHINSON","PS 083 DONALD HERTZ","PS 087 BRONX","PS 089 BRONX","PS 096 RICHARD RODGERS","PS 097 BRONX","PS 103 HECTOR FONTANEZ","PS 105 SEN ABRAHAM BERNSTEIN","PS 106 PARKCHESTER","PS 108 PHILIP J ABINANTI","PS 111 SETON FALLS","PS 112 BRONXWOOD","PS 121 THROOP","PS 153 HELEN KELLER","PS 160 WALT DISNEY","PS 175 CITY ISLAND","PS 178 DR SELMAN WAKSMAN","PSMS 11X498 VAN NEST ACADEMY","PSMS 194","THE MATILDA AVENUE SCHOOL","THE STEAM BRIDGE SCHOOL","YOUNG VOICES ACADEMY OF THE BRONX","ARCHER ELEMENTARY SCHOOL","BRONX LITTLE SCHOOL","CULTIVATING HEARTS AND MINDS PREK CENTER","FAIRMONT NEIGHBORHOOD SCHOOL","PS 006 WEST FARMS","PS 044 DAVID C FARRAGUT","PS 047 JOHN RANDOLPH","PS 057 CRESCENT","PS 061 FRANCISCO OLLER","PS 066 SCHOOL OF HIGHER EXPECTATIONS","PS 067 MOHEGAN SCHOOL","PS 134 GEORGE F BRISTOW","PS 150 CHARLES JAMES FOX","PS 195","PS 196","PS 211","PS 214","PS 536","PS 595","SAMARA COMMUNITY SCHOOL","THE SCHOOL OF SCIENCE AND APPLIED LEARNING","URBAN SCHOLARS COMMUNITY SCHOOL","PS 168","PS 723","PS X010","PS X017","PS X188","PS X596","PS X643","P186X WALTER J DAMROSCH SCHOOL","THE BRONX SCHOOL FOR CONTINUOUS LEARNERS","THE VIDA BOGART SCHOOL FOR ALL CHILDREN","ACADEMY OF ARTS AND LETTERS","ALBEE SQUARE MONTESSORI PUBLIC SCHOOL","DISTRICT 13 PREK CENTER","PS 003 THE BEDFORD VILLAGE","PS 011 PURVIS J BEHAN","PS 020 CLINTON HILL","PS 044 MARCUS GARVEY","PS 046 EDWARD C BLUM","PS 056 LEWIS H LATIMER","PS 067 CHARLES A DORSEY","PS 093 WILLIAM H PRESCOTT","PS 133 WILLIAM A BUTLER","PS 256 BENJAMIN BANNEKER","PS 270 JOHANN DEKALB","PS 282 PARK SLOPE","PS 287 BAILEY K ASHFORD","PS 307 DANIEL HALE WILLIAMS","PS 54 THE DETECTIVE RAFAEL RAMOS SCHOOL","PUBLIC SCHOOL 9 THE SARAH SMITH GARNET SCHOOL","THE EMILY WARREN ROEBLING SCHOOL","BROOKLYN ARBOR ELEMENTARY SCHOOL","PS 016 LEONARD DUNKLY","PS 017 HENRY D WOODWORTH","PS 018 EDWARD BUSH","PS 023 CARTER G WOODSON","PS 031 SAMUEL F DUPONT","PS 034 OLIVER H PERRY","PS 059 THE DAWN BEST SCHOOL","PS 084 JOSE DE DIEGO","PS 110 THE MONITOR","PS 120 CARLOS TAPIA","PS 132 THE CONSELYEA SCHOOL","PS 147 ISAAC REMSEN","PS 196 TEN EYCK","PS 250 GEORGE H LINDSAY","PS 257 JOHN F HYLAN","PS 297 ABRAHAM STOCKTON","PS 319","PS 380 JOHN WAYNE ELEMENTARY","PSIS 157 THE BENJAMIN FRANKLIN HEALTH SCIEN","MAGNET SCHOOL OF MATH SCIENCE AND DESIGN TECHNOLO","PS 001 THE BERGEN","PS 015 PATRICK F DALY","PS 024","PS 029 JOHN M HARRIGAN","PS 032 SAMUEL MILLS SPROLE","PS 038 THE PACIFIC","PS 039 HENRY BRISTOW","PS 058 THE CARROLL","PS 094 THE HENRY LONGFELLOW","PS 107 JOHN W KIMBALL","PS 124 SILAS B DUTCHER","PS 130 THE PARKSIDE","PS 131 BROOKLYN","PS 169 SUNSET PARK","PS 172 BEACON SCHOOL OF EXCELLENCE","PS 230 DORIS L COHEN","PS 261 ZIPPORIAH MILLS","PS 295","PS 321 WILLIAM PENN","PS 958","PREK CENTER AT BISHOP FORD SCHOOL SITE","SUNSET PARK AVENUES ELEMENTARY SCHOOL","THE BROOKLYN NEW SCHOOL PS 146","THE ELIZABETH JENNINGS SCHOOL FOR BOLD EXPLORERS","THE LITTLE BROOKLYN PREK CENTER","THE MAURICE SENDAK COMMUNITY SCHOOL","THE SCHOOL OF CREATIVITY AND INNOVATION","THE WINDSOR TERRACE SCHOOL","BRIGHTER CHOICE COMMUNITY SCHOOL","BROOKLYN BROWNSTONE SCHOOL","PS 005 DR RONALD MCNAIR","PS 021 CRISPUS ATTUCKS","PS 025 EUBIE BLAKE SCHOOL","PS 026 JESSE OWENS","PS 040 GEORGE W CARVER","PS 081 THADDEUS STEVENS","PS 243K THE WEEKSVILLE SCHOOL","PS 262 EL HAJJ MALIK EL SHABAZZ ELEMENTARY SCHOO","PS 308 CLARA CARDWELL","PS 309 THE GEORGE E WIBECAN PREPARATORY ACADEMY","PS 335 GRANVILLE T WOODS","BROOKLYN ARTS AND SCIENCE ELEMENTARY SCHOOL","DR JACQUELINE PEEKDAVIS SCHOOL","MS K394","NEW BRIDGES ELEMENTARY","NORMA ADAMS CLEMONS ACADEMY","PS 091 THE ALBANY AVENUE SCHOOL","PS 092 ADRIAN HEGEMAN","PS 138 BROOKLYN","PS 161 THE CROWN","PS 181 BROOKLYN","PS 189 THE BILINGUAL CENTER","PS 191 PAUL ROBESON","PS 221 TOUSSAINT LOUVERTURE","PS 241 EMMA L JOHNSTON","PS 249 THE CATON","PS 289 GEORGE V BROWER","PS 316 ELIJAH STROUD","PS 375 JACKIE ROBINSON SCHOOL","PS 397 FOSTERLAURIE","PS 398 WALTER WEAVER","PS 399 STANLEY EUGENE CLARK","PS 770 NEW AMERICAN ACADEMY","PS 114 RYDER ELEMENTARY","PS 115 DANIEL MUCATEL SCHOOL","PS 135 SHELDON A BROOKNER","PS 208 ELSA EBELING","PS 219 KENNEDYKING","PS 233 LANGSTON HUGHES","PS 235 JANICE MARIE KNIGHT SCHOOL","PS 244 RICHARD R GREEN","PS 268 EMMA LAZARUS","PS 272 CURTIS ESTABROOK","PS 276 LOUIS MARSHALL","PS 279 HERMAN SCHREIBER","PS 66","BROOKLYN GARDENS ELEMENTARY SCHOOL","EAST NEW YORK ELEMENTARY SCHOOL OF EXCELLENCE","PS 007 ABRAHAM LINCOLN","PS 013 ROBERTO CLEMENTE","PS 065","PS 089 CYPRESS HILLS","PS 108 SAL ABBRACCIAMENTO","PS 149 DANNY KAYE","PS 158 WARWICK","PS 159 ISAAC PITKIN","PS 190 SHEFFIELD","PS 202 ERNEST S JENKYNS","PS 213 NEW LOTS","PS 214 MICHAEL FRIEDSAM","PS 224 HALE A WOODRUFF","PS 273 WORTMAN","PS 290 JUAN MOREL CAMPOS","PS 306 ETHAN ALLEN","PS 328 PHYLLIS WHEATLEY","PS 345 PATROLMAN ROBERT BOLDEN","PS 346 ABE STARK","PS 938","THE FRESH CREEK SCHOOL","BROOKLYN SCHOOL OF INQUIRY","DISTRICT 20 PREK CENTER","JOANNE SEMINARA SCHOOL OF LAW AND MEDICINE","PS 048 MAPLETON","PS 102 THE BAYVIEW","PS 105 THE BLYTHEBOURNE","PS 112 LEFFERTS PARK","PS 127 MCKINLEY PARK","PS 160 WILLIAM T SAMPSON","PS 163 BATH BEACH","PS 164 CAESAR RODNEY","PS 176 OVINGTON","PS 179 KENSINGTON","PS 185 WALTER KASSENBROCK","PS 186 DR IRVING A GLADSTONE","PS 192 THE MAGNET SCHOOL FOR MATH AND SCIENCE","PS 200 BENSON SCHOOL","PS 204 VINCE LOMBARDI","PS 205 CLARION","PS 229 DYKER","PS 247 BROOKLYN","PS 264 BAY RIDGE ELEMENTARY SCHOOL FOR THE ARTS","PS 503 THE SCHOOL OF DISCOVERY","PS 506 THE SCHOOL OF JOURNALISM TECHNOLOGY","PS 69 VINCENT D GRIPPO SCHOOL","PS 748 BROOKLYN SCHOOL FOR GLOBAL SCHOLARS","PSIS 104 THE FORT HAMILTON SCHOOL","PSIS 30 MARY WHITE OVINGTON","RALPH A FABRIZIO SCHOOL","SCHOOL OF MATH SCIENCE AND HEALTHY LIVING","SUNSET SCHOOL OF CULTURAL LEARNING","THE ACADEMY OF TALENTED SCHOLARS","THE DETECTIVE WENJIAN LIU SCHOOL OF CIVICS AND ENT","THE SEEALL ACADEMY","THE SCHOOL FOR FUTURE LEADERS","BROOKLYNS DAILY DISCOVERY PREK CENTER","PS 095 THE GRAVESEND","PS 099 ISAAC ASIMOV","PS 100 THE CONEY ISLAND SCHOOL","PS 101 THE VERRAZANO","PS 121 NELSON A ROCKEFELLER","PS 128 BENSONHURST","PS 153 HOMECREST","PS 177 THE MARLBORO","PS 188 MICHAEL E BERDY","PS 199 FREDERICK WACHTEL","PS 209 MARGARET MEAD","PS 212 LADY DEBORAH MOODY","PS 215 MORRIS H WEISS","PS 216 ARTURO TOSCANINI","PS 226 ALFRED DE B MASON","PS 238 ANNE SULLIVAN","PS 253","PS 288 THE SHIRLEY TANYHILL","PS 329 SURFSIDE","PS 90 EDNA COHEN SCHOOL","PS 97 THE HIGHLAWN","PS K225 THE EILEEN E ZAGLIN","PS 052 SHEEPSHEAD BAY","PS 109","PS 119 AMERSFORT","PS 139 ALEXINE A FENTY","PS 193 GIL HODGES","PS 194 RAOUL WALLENBERG","PS 195 MANHATTAN BEACH","PS 197 THE KINGS HIGHWAY ACADEMY","PS 198 BROOKLYN","PS 203 FLOYD BENNETT SCHOOL","PS 206 JOSEPH F LAMB","PS 207 ELIZABETH G LEARY","PS 217 COLONEL DAVID MARCUS SCHOOL","PS 222 KATHERINE R SNYDER","PS 236 MILL BASIN","PS 245","PS 251 PAERDEGAT","PS 254 DAG HAMMARSKJOLD","PS 255 BARBARA REING SCHOOL","PS 277 GERRITSEN BEACH","PS 312 BERGEN BEACH","PS 326","PS 361 EAST FLATBUSH EARLY CHILDHOOD SCHOOL","PS 889","PS K134","PS K315","SCHOOL OF SCIENCE TECHNOLOGY","THE JOAN SNOW PREK CENTER","BROOKLYN LANDMARK ELEMENTARY SCHOOL","CHRISTOPHER AVENUE COMMUNITY SCHOOL","PS 041 FRANCIS WHITE","PS 137 RACHEL JEAN MITCHELL","PS 150 CHRISTOPHER","PS 156 WAVERLY","PS 165 IDA POSNER","PS 178 SAINT CLAIR MCKELWAY","PS 184 NEWPORT","PS 298 DR BETTY SHABAZZ","PS 327 DR ROSE B ENGLISH","PS IS 155 NICHOLAS HERKIMER","PSIS 323","RIVERDALE AVENUE COMMUNITY SCHOOL","THE GREGORY JOCKO JACKSON SCHOOL OF SPORTS ART A","PS IS 384 FRANCES E CARTER","PS 075 MAYDA CORTIELLA","PS 086 THE IRVINGTON","PS 106 EDWARD EVERETT HALE","PS 116 ELIZABETH L FARRELL","PS 123 SUYDAM","PS 145 ANDREW JACKSON","PS 151 LYNDON B JOHNSON","PS 274 KOSCIUSKO","PS 299 THOMAS WARREN FIELD","PS 376","PS 377 ALEJANDRINA B DE GAUTIER","PSIS 045 HORACE E GREENE","PS 36","PS 368","PS 370","PS 372 THE CHILDRENS SCHOOL","PS K004","PS K053","PS K077","PS K140","PS K141","PS K231","PS K369 COY L COX SCHOOL","PS K721 BROOKLYN OCCUPATIONAL TRAINING CENTER","PS K771","PS K811 CONNIE LEKAS SCHOOL","SID MILLER ACADEMY","EARTH SCHOOL","NEIGHBORHOOD SCHOOL","NEW EXPLORATIONS INTO SCIENCE TECHNOLOGY AND MATH","PS 015 ROBERTO CLEMENTE","PS 020 ANNA SILVER","PS 034 FRANKLIN D ROOSEVELT","PS 064 ROBERT SIMON","PS 110 FLORENCE NIGHTINGALE","PS 134 HENRIETTA SZOLD","PS 140 NATHAN STRAUS","PS 142 AMALIA CASTRO","PS 184M SHUANG WEN","PS 188 THE ISLAND SCHOOL","THE CHILDRENS WORKSHOP SCHOOL","THE EAST VILLAGE COMMUNITY SCHOOL","THE STAR ACADEMY PS63","BATTERY PARK CITY SCHOOL","DISTRICT 2 PREK CENTER","EAST SIDE ELEMENTARY SCHOOL PS 267","ELLA BAKER SCHOOL","PS 001 ALFRED E SMITH","PS 002 MEYER LONDON","PS 003 CHARRETTE SCHOOL","PS 006 LILLIE D BLAKE","PS 011 THE SARAH J GARNET ELEMENTARY SCHOOL","PS 033 CHELSEA PREP","PS 040 AUGUSTUS SAINTGAUDENS","PS 041 GREENWICH VILLAGE","PS 042 BENJAMIN ALTMAN","PS 051 ELIAS HOWE","PS 059 BEEKMAN HILL INTERNATIONAL","PS 111 ADOLPH S OCHS","PS 116 MARY LINDLEY MURRAY","PS 124 YUNG WING","PS 126 JACOB AUGUST RIIS","PS 130 HERNANDO DE SOTO","PS 150","PS 158 BAYARD TAYLOR","PS 183 ROBERT L STEVENSON","PS 198 ISIDOR E IDA STRAUS","PS 212 MIDTOWN WEST","PS 234 INDEPENDENCE SCHOOL","PS 290 MANHATTAN NEW SCHOOL","PS 527 EAST SIDE SCHOOL FOR SOCIAL ACTION","PS 77 LOWER LAB SCHOOL","PS 89","PSIS 217 ROOSEVELT ISLAND","SIXTH AVENUE ELEMENTARY SCHOOL","SPRUCE STREET SCHOOL","THE 47 AMERICAN SIGN LANGUAGE ENGLISH LOWER SCHO","THE PECK SLIP SCHOOL","THE RIVER SCHOOL","YORKVILLE COMMUNITY SCHOOL","PS 009 SARAH ANDERSON","PS 075 EMILY DICKINSON","PS 076 A PHILIP RANDOLPH","PS 084 LILLIAN WEBER","PS 087 WILLIAM SHERMAN","PS 145 THE BLOOMINGDALE SCHOOL","PS 149 SOJOURNER TRUTH","PS 163 ALFRED E SMITH","PS 165 ROBERT E SIMON","PS 166 THE RICHARD RODGERS SCHOOL OF THE ARTS AN","PS 180 HUGO NEWMAN","PS 199 JESSIE ISADOR STRAUS","PS 242 THE YOUNG DIPLOMATS MAGNET ACADEMY","PS 333 MANHATTAN SCHOOL FOR CHILDREN","PS 452","STEM INSTITUTE OF MANHATTAN","SPECIAL MUSIC SCHOOL","THE ANDERSON SCHOOL","THE LOCKE SCHOOL OF ARTS AND ENGINEERING","THE RIVERSIDE SCHOOL FOR MAKERS AND ARTISTS","CENTRAL PARK EAST I","CENTRAL PARK EAST II","JAMES WELDON JOHNSON","MOSAIC PREPARATORY ACADEMY","PS 007 SAMUEL STERN","PS 083 LUIS MUNOZ RIVERA","PS 096 JOSEPH LANZETTA","PS 102 JACQUES CARTIER","PS 108 ASSEMBLYMAN ANGELO DEL TORO EDUCATIONAL C","PS 112 JOSE CELSO BARBOSA","PS 146 ANN M SHORT","PS 155 WILLIAM PACA","PS 171 PATRICK HENRY","PS 38 ROBERTO CLEMENTE","RIVER EAST ELEMENTARY","TAG YOUNG SCHOLARS","THE BILINGUAL BICULTURAL SCHOOL","THE LEXINGTON ACADEMY","PS 030 HERNANDEZHUGHES","PS 036 MARGARET DOUGLAS","PS 046 ARTHUR TAPPAN","PS 092 MARY MCLEOD BETHUNE","PS 123 MAHALIA JACKSON","PS 125 RALPH BUNCHE","PS 129 JOHN H FINLEY","PS 133 FRED R MOORE","PS 154 HARRIET TUBMAN","PS 161 PEDRO ALBIZU CAMPOS","PS 175 HENRY H GARNET","PS 194 COUNTEE CULLEN","PS 197 JOHN B RUSSWURM","PS 200 THE JAMES MCCUNE SMITH SCHOOL","TEACHERS COLLEGE COMMUNITY SCHOOL","THURGOOD MARSHALL ACADEMY LOWER SCHOOL","AMISTAD DUAL LANGUAGE SCHOOL","CASTLE BRIDGE SCHOOL","DOS PUENTES ELEMENTARY SCHOOL","MUSCOTA","PS 004 DUKE ELLINGTON","PS 005 ELLEN LURIE","PS 008 LUIS BELLIARD","PS 018 PARK TERRACE","PS 028 WRIGHT BROTHERS","PS 048 PO MICHAEL J BUCZEK","PS 098 SHORAC KAPPOCK","PS 115 ALEXANDER HUMBOLDT","PS 128 AUDUBON","PS 132 JUAN PABLO DUARTE","PS 152 DYCKMAN VALLEY","PS 153 ADAM CLAYTON POWELL","PS 189","PS 192 JACOB H SCHIFF","PSIS 173 FORT WASHINGTON SCHOOL IN THE HEIGHT","PSIS 187 HUDSON CLIFFS","PSIS 210 TWENTYFIRST CENTURY ACADEMY FOR C","PAULA HEDBAVNY SCHOOL","PROFESSOR JUAN BOSCH PUBLIC SCHOOL","THE WILLIAM LYNCH SCHOOL","WASHINGTON HEIGHTS ACADEMY","WASHINGTON HEIGHTS EXPEDITIONARY LEARNING SCHOOL","HOME INSTRUCTION","HOSPITAL SCHOOLS","PS 035","PS 138","PS M094","PS M169 ROBERT F KENNEDY","PS M226","PS M811 MICKEY MANTLE SCHOOL","ACE ACADEMY FOR SCHOLARS AT THE GERALDINE FERRA","ELM TREE ELEMENTARY SCHOOL","HELEN M MARSHALL SCHOOL","LEARNERS AND LEADERS","MOSAIC PREK CENTER","PS 007 LOUIS F SIMEONE","PS 012 JAMES B COLGATE","PS 013 CLEMENT C MOORE","PS 014 FAIRVIEW","PS 019 MARINO JEANTET","PS 049 DOROTHY BONAWIT KOLE","PS 068 CAMBRIDGE","PS 071 FOREST","PS 088 SENECA","PS 091 RICHARD ARKWRIGHT","PS 102 BAYVIEW","PS 110","PS 128 THE LORRAINE TUZZO JUNIPER VALLEY ELEMEN","PS 143 LOUIS ARMSTRONG","PS 153 MASPETH ELEM","PS 199 MAURICE A FITZGERALD","PS 229 EMANUEL KAPLAN","PS 239","PS 28 THE THOMAS EMANUEL EARLY CHILDHOOD CENTE","PS 58 THE SCHOOL OF HEROES","PS 81Q JEAN PAUL RICHTER","PS 89Q THE JOSE PERALTA SCHOOL OF DREAMERS","PS Q016 THE NANCY DEBENEDITTIS SCHOOL","PSIS 087 MIDDLE VILLAGE","PSIS 113 ANTHONY J PRANZO","PSIS 119 THE GLENDALE","PIONEER ACADEMY","THE CHILDRENS LAB SCHOOL","DISTRICT 25 PREK CENTER","PS 020 JOHN BOWNE","PS 021 EDWARD HART","PS 022 THOMAS JEFFERSON","PS 024 ANDREW JACKSON","PS 029 QUEENS","PS 032 STATE STREET","PS 079 FRANCIS LEWIS","PS 107 THOMAS A DOOLEY","PS 120 QUEENS","PS 129 PATRICIA LARKIN","PS 130","PS 154 QUEENS","PS 163 FLUSHING HEIGHTS","PS 164 QUEENS VALLEY","PS 165 EDITH K BERGTRAUM","PS 169 BAY TERRACE","PS 184 FLUSHING MANOR","PS 193 ALFRED J KENNEDY","PS 201 THE DISCOVERY SCHOOL FOR INQUIRY AND RESE","PS 209 CLEARVIEW GARDENS","PS 214 CADWALLADER COLDEN","PS 219 PAUL KLAPPER","PS 242 LEONARD P STAVISKY EARLY CHILDHOOD SCHOO","PSMS 200 THE MAGNET SCHOOL OF GLOBAL STUDIE","THE ACTIVE LEARNING ELEMENTARY SCHOOL","THE QUEENS COLLEGE SCHOOL FOR MATH SCIENCE AND TE","PS 018 WINCHESTER","PS 026 RUFUS KING","PS 031 BAYSIDE","PS 041 CROCHERON","PS 046 ALLEY POND","PS 094 DAVID D PORTER","PS 098 THE DOUGLASTON SCHOOL","PS 133 THE BELLEROSE SCHOOL OF EXCELLENCE","PS 159","PS 162 JOHN GOLDEN","PS 173 FRESH MEADOWS","PS 186 CASTLEWOOD","PS 188 KINGSBURY","PS 191 MAYFLOWER","PS 203 OAKLAND GARDENS","PS 205 ALEXANDER GRAHAM BELL","PS 213 THE CARL ULLMAN SCHOOL","PS 221 THE NORTH HILLS SCHOOL","PS 376","PS IS 178 HOLLISWOOD","PSIS 266","THE CIVIC SCHOOL OF BAYSIDE HILLS","THE JAMES J AMBROSE SCHOOL","DISTRICT 27 PREK CENTER","GOLDIE MAPLE ACADEMY","LIGHTHOUSE ELEMENTARY SCHOOL","NEW YORK CITY ACADEMY FOR DISCOVERY","P S 62 CHESTER PARK SCHOOL","PS 043","PS 045 CLARENCE WITHERSPOON","PS 047 CHRIS GALAS","PS 051","PS 056 HARRY EICHLER","PS 060 WOODHAVEN","PS 063 OLD SOUTH","PS 064 JOSEPH P ADDABBO","PS 066 JACQUELINE KENNEDY ONASSIS","PS 090 HORACE MANN","PS 096","PS 097 FOREST PARK","PS 100 GLEN MORRIS","PS 104 THE BAYS WATER","PS 105 THE BAY SCHOOL","PS 108 CAPTAIN VINCENT G FOWLER","PS 123","PS 124 OSMOND A CHURCH","PS 146 HOWARD BEACH","PS 155","PS 183 DR RICHARD R GREEN","PS 197 THE OCEAN SCHOOL","PS 207 ROCKWOOD PARK","PS 223 LYNDON B JOHNSON","PS 232 LINDENWOOD","PS 254 THE ROSA PARKS SCHOOL","PS 273","PS 65 THE RAYMOND YORK ELEMENTARY SCHOOL","PSMS 042 R VERNAM","PSMS 114 BELLE HARBOR","QUEENS EXPLORERS ELEMENTARY SCHOOL","STAR LEADERSHIP ACADEMY","THE RANDOLPH HOLDER SCHOOL FOR SOCIAL JUSTICE","WATERSIDE CHILDRENS STUDIO SCHOOL","WAVE PREPARATORY ELEMENTARY SCHOOL","DAVID N DINKINS SCHOOL","JAMAICA CHILDRENS SCHOOL","PS 040 SAMUEL HUNTINGTON","PS 050 TALFOURD LAWN ELEMENTARY SCHOOL","PS 054 HILLSIDE","PS 055 MAURE","PS 082 HAMMOND","PS 099 KEW GARDENS","PS 101 SCHOOL IN THE GARDENS","PS 117 J KELD BRIARWOOD SCHOOL","PS 121 QUEENS","PS 139 REGO PARK","PS 140 EDWARD K ELLINGTON","PS 144 COL JEROMUS REMSEN","PS 160 WALTER FRANCIS BISHOP","PS 161 ARTHUR ASHE SCHOOL","PS 174 WILLIAM SIDNEY MOUNT","PS 175 THE LYNN GROSS DISCOVERY SCHOOL","PS 182 SAMANTHA SMITH","PS 196 GRAND CENTRAL PARKWAY","PS 206 THE HORACE HARDING SCHOOL","PS 220 EDWARD MANDEL","PS Q086","PS 80 THE THURGOOD MARSHALL MAGNET SCHOOL OF MULT","THE ACADEMY FOR EXCELLENCE THROUGH THE ARTS","THE EZRA JACK KEATS PREK CENTER","THE JERMAINE L GREEN STEM INSTITUTE OF QUEENS","THE QUEENS SCHOOL FOR LEADERSHIP AND EXCELLENCE","CYNTHIA JENKINS SCHOOL","DISTRICT 29 PREK CENTER","PS 015 JACKIE ROBINSON","PS 033 EDWARD M FUNK","PS 034 JOHN HARVARD","PS 035 NATHANIEL WOODHULL","PS 036 SAINT ALBANS SCHOOL","PS 038 ROSEDALE","PS 052 QUEENS","PS 095 EASTWOOD","PS 118 LORRAINE HANSBERRY","PS 131 ABIGAIL ADAMS","PS 132 RALPH BUNCHE","PS 134 HOLLIS","PS 136 ROY WILKINS","PS 156 LAURELTON","PS 176 CAMBRIA HEIGHTS","PS 181 BROOKFIELD","PS 195 WILLIAM HABERLE","PS 251 QUEENS","PS 360","PSIS 116 WILLIAM C HUGHLEY","PSIS 208","PSIS 268","PSIS 295","PSMS 138 SUNRISE","PSMS 147 RONALD MCNAIR","THE BELLAIRE SCHOOL","THE GORDON PARKS SCHOOL","DISTRICT 30 PREK CENTER","EAST ELMHURST COMMUNITY SCHOOL","HUNTERS POINT ELEMENTARY SCHOOL","PS 002 ALFRED ZIMBERG","PS 011 KATHRYN PHELAN","PS 017 HENRY DAVID THOREAU","PS 069 JACKSON HEIGHTS","PS 070","PS 076 WILLIAM HALLET","PS 084 STEINWAY","PS 085 JUDGE CHARLES VALLONE","PS 092 HARRY T STEWART SR","PS 111 JACOB BLACKWELL","PS 112 DUTCH KILLS","PS 122 MAMIE FAY","PS 127 AEROSPACE SCIENCE MAGNET SCHOOL","PS 148 QUEENS","PS 149 CHRISTA MCAULIFFE","PS 150 QUEENS","PS 151 MARY D CARTER","PS 152 GWENDOLINE N ALLEYNE SCHOOL","PS 166 HENRY GRADSTEIN","PS 171 PETER G VAN ALST","PS 212","PS 234","PS Q222 FIRE FIGHTER CHRISTOPHER A SANTORA SC","PSIS 78Q","PS280Q HOME OF THE LIONHEARTS","THE 30TH AVENUE SCHOOL GT CITYWIDE","THE HECTOR FIGUEROA SCHOOL","THE IVAN LAFAYETTE EARLY CHILDHOOD SCHOOL OF THE A","THE WOODSIDE COMMUNITY SCHOOL","PS 009","PS Q004","PS Q023 QUEENS CHILDREN CENTER","PS Q177","PS Q224","PS Q233","PS Q255","PS Q256","PS Q811","PS Q993","ROBERT E PEARY SCHOOL","THE RIVERVIEW SCHOOL","FORT HILL COLLABORATIVE ELEMENTARY SCHOOL","NAPLES STREET ELEMENTARY SCHOOL","PS 001 TOTTENVILLE","PS 003 THE MARGARET GIOIOSA SCHOOL","PS 004 MAURICE WOLLIN","PS 005 HUGUENOT","PS 013 M L LINDEMEYER","PS 016 JOHN J DRISCOLL","PS 018 JOHN G WHITTIER","PS 019 THE CURTIS SCHOOL","PS 020 PORT RICHMOND","PS 022 GRANITEVILLE","PS 023 RICHMONDTOWN","PS 026 THE CARTERET SCHOOL","PS 029 BARDWELL","PS 030 WESTERLEIGH","PS 031 WILLIAM T DAVIS","PS 032 THE GIFFORD SCHOOL","PS 036 J C DRUMGOOLE","PS 038 GEORGE CROMWELL","PS 042 ELTINGVILLE","PS 044 THOMAS C BROWN","PS 045 JOHN TYLER","PS 046 ALBERT V MANISCALCO","PS 048 WILLIAM G WILCOX","PS 050 FRANK HANKINSON","PS 052 JOHN C THOMPSON","PS 054 CHARLES W LENG","PS 055 HENRY M BOEHM","PS 057 HUBERT H HUMPHREY","PS 060 ALICE AUSTEN","PS 069 DANIEL D TOMPKINS","PS 11 THOMAS DONGAN SCHOOL","PS 21 MARGARET EMERYELM PARK","PS 35 THE CLOVE VALLEY SCHOOL","PS 39 FRANCIS J MURPHY JR","PS 56 THE LOUIS DESARIO SCHOOL","PS 6 CORPORAL ALLAN F KIVLEHAN SCHOOL","PS 65 THE ACADEMY OF INNOVATIVE LEARNING","PS 74 FUTURE LEADERS ELEMENTARY SCHOOL","PS 78","PS 8 SHIRLEE SOLOMON","PORT RICHMOND SCHOOL FOR VISIONARY LEARNING","SPACE SHUTTLE COLUMBIA SCHOOL","STATEN ISLAND SCHOOL OF CIVIC LEADERSHIP","THE BARBARA ESSELBORN SCHOOL","THE HARBOR VIEW SCHOOL","THE KATHLEEN GRIMM SCHOOL FOR LEADERSHIP AND SUSTA","THE MICHAEL J PETRIDES SCHOOL","THE RICHMOND PREK CENTER","THE STEPHANIE A VIERNO SCHOOL","THE WAVERLY ACADEMY OF EMPOWERED LEARNERS","PS R373","SOUTH RICHMOND HIGH SCHOOL ISPS 25","THE DAVID MARQUIS SCHOOL OF THE ARTS"],"boro":["Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Bronx","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Brooklyn","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Manhattan","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Queens","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island","Staten Island"],"district":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,75,75,75,75,75,75,75,75,75,75,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,16,16,16,16,16,16,16,16,16,16,16,16,16,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,17,18,18,18,18,18,18,18,18,18,18,18,18,18,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,19,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,32,32,32,32,32,32,32,32,32,32,32,32,32,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,75,75,75,75,75,75,75,75,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,75,75,75,75,75,75,75,75,75,75,75,75,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,31,75,75,75],"curricula":["EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Wit & Wisdom OR Into Reading (at schools with dual language programs","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Wit & Wisdom","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","EL Education","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading","Into Reading"]},"columns":[{"id":"school_name","name":"School Name","type":"character","minWidth":240},{"id":"boro","name":"Borough","type":"character","minWidth":110},{"id":"district","name":"District","type":"numeric","minWidth":90},{"id":"curricula","name":"Curriculum","type":"character","minWidth":180}],"filterable":true,"searchable":true,"defaultPageSize":25,"highlight":true,"bordered":true,"striped":true,"dataKey":"49a2e2acfd6071a34951197099a1ad8e"},"children":[]},"class":"reactR_markup"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</div>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Built with Quarto • Hosted on GitHub Pages • <span class="citation" data-cites="brdyknndy">@brdyknndy</span></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
