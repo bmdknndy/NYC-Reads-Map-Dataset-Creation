@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  page-footer: "Built with Quarto • Hosted on GitHub Pages • @brdyknndy"
+  page-footer: "Hosted on GitHub Pages • @brdyknndy • [View the repo](https://github.com/bmdknndy/NYC-Reads-Map-Dataset-Creation)"
 
 format:
   html:
